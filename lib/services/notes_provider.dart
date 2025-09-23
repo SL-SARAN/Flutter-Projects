@@ -6,7 +6,7 @@ class NoteProvider extends ChangeNotifier{
 
   final List<String> _allNotes = initializeDb();
 
-  List<String> get notes => _allNotes;
+  List<String> get noteList => _allNotes;
 
   void providerAddNotesToDb() {
     saveToDb(_allNotes);

@@ -12,7 +12,7 @@ class HomePage extends StatefulWidget {
 class _HomePageState extends State<HomePage> {
   @override
   Widget build(BuildContext context) {
-    List<String> allnotes = context.watch<NoteProvider>().notes;
+    List<String> allnotes = context.watch<NoteProvider>().noteList;
     return Scaffold(
       appBar: AppBar(
         title: const Text("Your Notes"),
@@ -36,7 +36,7 @@ class _HomePageState extends State<HomePage> {
                   onPressed: () async {
                     await deleteDialog(index);
                   },
-                  icon: Icon(Icons.delete),
+                  icon: const Icon(Icons.delete),
                 ),
               ),
             ],
@@ -48,7 +48,7 @@ class _HomePageState extends State<HomePage> {
         onPressed: () async {
           Navigator.of(context).pushNamed("/add_notes", arguments: -1);
         },
-        child: Icon(Icons.add),
+        child: const Icon(Icons.add),
       ),
     );
   }

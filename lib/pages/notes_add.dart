@@ -24,7 +24,7 @@ class _NoteAddState extends State<NoteAdd> {
     super.didChangeDependencies();
     index = ModalRoute.of(context)!.settings.arguments as int;
     if (index != -1) {
-      String textToUpdate = context.read<NoteProvider>().notes[index];
+      String textToUpdate = context.read<NoteProvider>().noteList[index];
       _note.text = textToUpdate;
       buttonText = "Update";
     }
