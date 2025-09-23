@@ -17,7 +17,7 @@ class _HomePageState extends State<HomePage> {
       appBar: AppBar(
         title: const Text("Your Notes"),
         centerTitle: true,
-        backgroundColor: Colors.blue,
+        backgroundColor: Colors.orange[700],
       ),
       body: ListView.builder(
         itemCount: allnotes.length,
@@ -44,7 +44,7 @@ class _HomePageState extends State<HomePage> {
         },
       ),
       floatingActionButton: FloatingActionButton(
-        backgroundColor: Colors.blue,
+        backgroundColor: Colors.orange[600],
         onPressed: () async {
           Navigator.of(context).pushNamed("/add_notes", arguments: -1);
         },

@@ -48,7 +48,7 @@ class _NoteAddState extends State<NoteAdd> {
     return Scaffold(
       appBar: AppBar(
         title: Text("Add the Notes"),
-        backgroundColor: Colors.blue,
+        backgroundColor: Colors.orange[700],
       ),
       body: Padding(
         padding: EdgeInsets.all(15),
@@ -67,7 +67,7 @@ class _NoteAddState extends State<NoteAdd> {
                       addExpense();
                     },
                     style: TextButton.styleFrom(
-                      backgroundColor: const Color.fromARGB(255, 62, 139, 248),
+                      backgroundColor: const Color.fromARGB(255, 255, 118, 38),
                       foregroundColor: Colors.black,
                     ),
                     child: Text(buttonText, style: TextStyle(

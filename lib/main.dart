@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:notes_tracker/home_page.dart';
 import 'package:notes_tracker/pages/notes_add.dart';
 import 'package:notes_tracker/services/db/db_provider.dart';
@@ -24,10 +25,40 @@ class NotesTracker extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      title: "Expense Tracker",
-      home: const HomePage(),
+      title: "Notes",
+      home: const SplashScreen(),
       routes: {"/add_notes": (context) => const NoteAdd()},
     );
   }
 }
+
+class SplashScreen extends StatefulWidget {
+  const SplashScreen({super.key});
+
+  @override
+  State<SplashScreen> createState() => _SplashScreenState();
+}
+
+class _SplashScreenState extends State<SplashScreen> {
+  @override
+  void initState() {
+    super.initState();
+    Timer(Duration(seconds: 4), () {
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(builder: (context) => HomePage()),
+      );
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      color: Colors.orange[600],
+      child: Image.asset(
+        "assets/images/app_icon.png"
+      ),
+    );
+  }
+}
+
